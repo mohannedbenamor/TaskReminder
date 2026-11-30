@@ -1,0 +1,10 @@
+{
+  "taches": [
+    { "titre": "Réviser Programmation mobile", "echeance": "2026-03-10", "priorite": "haute" },
+    { "titre": "Rendre le TP3",                "echeance": "2026-03-12", "priorite": "haute" },
+    { "titre": "Acheter un chargeur USB",      "echeance": "2026-03-15", "priorite": "basse" },
+    { "titre": "Appeler le médecin",           "echeance": "2026-03-11", "priorite": "moyenne" },
+    { "titre": "Payer la facture internet",    "echeance": "2026-03-20", "priorite": "moyenne" },
+    { "titre": "Préparer la soutenance",       "echeance": "2026-04-02", "priorite": "haute" }
+  ]
+}

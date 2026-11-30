@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">TaskReminder</string>
+    <string name="nom_utilisateur">Nom utilisateur</string>
+    <string name="se_souvenir_de_moi">Se souvenir de moi</string>
+    <string name="connexion">Connexion</string>
+</resources>
